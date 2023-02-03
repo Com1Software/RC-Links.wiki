@@ -6,5 +6,7 @@ cars
 
 [![redcat](https://cdn.shopify.com/s/files/1/0079/2428/5530/files/logo.png?v=1613622580)redcat](https://www.redcatracing.com/)
 
+[![](https://www.tamiyausa.com/static/tamiya/images/logo.png)tamiya](https://www.tamiyausa.com/shop/radio-control/cars/)
+
 [![bezgar](https://cdn.lovesavingsgroup.com/logos/bezgar.png) Bezgar](https://bezgar.com/)
 
