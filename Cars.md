@@ -1,7 +1,6 @@
 # Cars
 
-[Losi]
-(https://www.losi.com/)
+[Losi](https://www.losi.com/)
 
 [Traxxas](https://traxxas.com/)
 
