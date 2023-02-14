@@ -1,7 +1,6 @@
 # Cars
 
 [Losi](https://www.losi.com/)
-
 [Traxxas](https://traxxas.com/)
 
 [Redcat](https://www.redcatracing.com/)
