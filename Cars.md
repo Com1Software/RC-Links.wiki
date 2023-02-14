@@ -8,6 +8,8 @@
 
 [Teknorc](https://www.teknorc.com/)
 
+[MST RMX](https://www.rc-mst.com/index.php)
+
 [Mugen Seiki](https://www.mugenracing.com/)
 
 [Schumacher](https://www.racing-cars.com/)
