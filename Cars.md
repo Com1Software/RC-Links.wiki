@@ -14,6 +14,8 @@
 
 [Axial](https://www.axialadventure.com/)
 
+[Kyosho](https://kyoshoamerica.com/)
+
 [Hosim](https://www.hosim.com/)
 
 [Associatedelectrics](https://www.associatedelectrics.com/)
