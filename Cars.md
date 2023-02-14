@@ -1,7 +1,5 @@
 # Cars
 
-# Trucks
-
 [Losi](https://www.losi.com/)
 
 [Traxxas](https://traxxas.com/)
@@ -22,3 +20,4 @@
 
 [Associatedelectrics](https://www.associatedelectrics.com/)
 
+[rc4wd](https://store.rc4wd.com/)
