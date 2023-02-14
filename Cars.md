@@ -10,6 +10,8 @@
 
 [Arrma](https://www.arrma-rc.com/)
 
+[Axial](https://www.axialadventure.com/)
+
 [Hosim](https://www.hosim.com/)
 
 [Associatedelectrics](https://www.associatedelectrics.com/)
