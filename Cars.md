@@ -8,6 +8,8 @@
 
 [HB Racing](https://hbracing.com/)
 
+[HPI Racing](https://www.hpiracing.com/)
+
 [Teknorc](https://www.teknorc.com/)
 
 [CEN Racing](https://www.cenracingusa.com/)
