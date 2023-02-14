@@ -26,6 +26,8 @@
 
 [Yokomo](https://teamyokomo.com/)
 
+[Bezgar](https://bezgar.com/)
+
 [Schumacher](https://www.racing-cars.com/)
 
 [Arrma](https://www.arrma-rc.com/)
