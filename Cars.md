@@ -10,7 +10,7 @@
 
 [Arrma](https://www.arrma-rc.com/)
 
-[Deerc.](https://www.deerc.com/)
+[Hosim](https://www.hosim.com/)
 
 [Associatedelectrics](https://www.associatedelectrics.com/)
 
