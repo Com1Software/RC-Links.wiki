@@ -5,4 +5,6 @@
 
 [RCPlanet](https://www.rcplanet.com/brands)
 
+[Helidirect](https://www.helidirect.com/)
+
 [RCSignUp Companies](https://www.rcsignup.com/companies/)
