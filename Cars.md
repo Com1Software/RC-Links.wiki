@@ -10,6 +10,8 @@
 
 [CEN Racing](https://www.cenracingusa.com/)
 
+[Reved](https://teamreved.com/en/)
+
 [MST RMX](https://www.rc-mst.com/index.php)
 
 [Mugen Seiki](https://www.mugenracing.com/)
