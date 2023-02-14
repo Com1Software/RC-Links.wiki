@@ -26,6 +26,8 @@
 
 [Kyosho](https://kyoshoamerica.com/)
 
+[FMS RC](https://www.fmshobby.com/)
+
 [Vanquish](https://www.vanquishproducts.com/)
 
 [Hosim](https://www.hosim.com/)
