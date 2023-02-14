@@ -14,6 +14,8 @@
 
 [Arrma](https://www.arrma-rc.com/)
 
+[Furitek](https://furitek.com/)
+
 [Axial](https://www.axialadventure.com/)
 
 [Kyosho](https://kyoshoamerica.com/)
