@@ -12,3 +12,5 @@
 
 [![bezgar](https://cdn.lovesavingsgroup.com/logos/bezgar.png) Bezgar](https://bezgar.com/)
 
+[Altair Power Pro] (https://altairaerial.com/collections/rc-trucks)
+
