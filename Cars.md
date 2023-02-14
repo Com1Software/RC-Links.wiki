@@ -8,6 +8,8 @@
 
 [Teknorc](https://www.teknorc.com/)
 
+[Mugen Seiki](https://www.mugenracing.com/)
+
 [Arrma](https://www.arrma-rc.com/)
 
 [Axial](https://www.axialadventure.com/)
@@ -20,6 +22,6 @@
 
 [RJSpeed.](https://www.rjspeed.com/)
 
-[Associatedelectrics](https://www.associatedelectrics.com/)
+[Associated](https://www.associatedelectrics.com/)
 
 [rc4wd](https://store.rc4wd.com/)
