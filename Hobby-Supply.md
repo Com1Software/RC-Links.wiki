@@ -8,3 +8,5 @@
 [Helidirect](https://www.helidirect.com/)
 
 [RCSignUp Companies](https://www.rcsignup.com/companies/)
+
+[Beach RC](https://beachrc.com/)
