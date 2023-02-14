@@ -8,5 +8,5 @@
 
 [![arrma](https://www.klarna.com/sac/images/logos/213330-1366224931.png)arrma](https://www.arrma-rc.com/)
 
-[![](https://www.towerhobbies.com/on/demandware.static/-/Sites-tower-us-Library/default/dwca7e4917/brands/nav-logos/asc_logo.png) Associatedelectrics](https://www.associatedelectrics.com/)
+[![](https://www.towerhobbies.com/on/demandware.static/-/Sites-tower-us-Library/default/dwca7e4917/brands/nav-logos/asc_logo.png)Associatedelectrics](https://www.associatedelectrics.com/)
 
