@@ -6,6 +6,8 @@
 
 [Redcat](https://www.redcatracing.com/)
 
+[HB Racing](https://hbracing.com/)
+
 [Teknorc](https://www.teknorc.com/)
 
 [CEN Racing](https://www.cenracingusa.com/)
