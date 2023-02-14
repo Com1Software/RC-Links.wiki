@@ -8,6 +8,8 @@
 
 [Redcat](https://www.redcatracing.com/)
 
+[Teknorc](https://www.teknorc.com/)
+
 [Arrma](https://www.arrma-rc.com/)
 
 [Axial](https://www.axialadventure.com/)
