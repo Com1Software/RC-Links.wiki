@@ -16,6 +16,8 @@
 
 [Kyosho](https://kyoshoamerica.com/)
 
+[Vanquish](https://www.vanquishproducts.com/)
+
 [Hosim](https://www.hosim.com/)
 
 [Associatedelectrics](https://www.associatedelectrics.com/)
