@@ -8,6 +8,8 @@
 
 [Teknorc](https://www.teknorc.com/)
 
+[CEN Racing](https://www.cenracingusa.com/)
+
 [MST RMX](https://www.rc-mst.com/index.php)
 
 [Mugen Seiki](https://www.mugenracing.com/)
