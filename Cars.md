@@ -18,6 +18,8 @@
 
 [Hosim](https://www.hosim.com/)
 
+[RJSpeed.](https://www.rjspeed.com/)
+
 [Associatedelectrics](https://www.associatedelectrics.com/)
 
 [rc4wd](https://store.rc4wd.com/)
