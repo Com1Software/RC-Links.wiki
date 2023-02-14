@@ -1,4 +1,4 @@
-# Cars
+# RC Car Manufacturers
 
 [Losi](https://www.losi.com/)
 
