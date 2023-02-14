@@ -1,12 +1,12 @@
 # Cars
 
-[![losi](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZYwWcLrWmZAR7mcE_lhEdMumh3zTHq54345MjWKhG_wRZpiVfWO8WH0Lo5Ur_NW8-g&usqp=CAU) Losi](https://www.losi.com/)
+[Losi](https://www.losi.com/)
 
-[![traxxas](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRjEvEr6W4NsN66FWn0413Z7RKgzvPJymJKg&usqp=CAU)Traxxas](https://traxxas.com/)
+[Traxxas](https://traxxas.com/)
 
-[![redcat](https://cdn.shopify.com/s/files/1/0079/2428/5530/files/logo.png?v=1613622580)redcat](https://www.redcatracing.com/)
+[Redcat](https://www.redcatracing.com/)
 
-[![arrma](https://www.klarna.com/sac/images/logos/213330-1366224931.png)arrma](https://www.arrma-rc.com/)
+[Arrma](https://www.arrma-rc.com/)
 
-[![associated](https://www.towerhobbies.com/on/demandware.static/-/Sites-tower-us-Library/default/dwca7e4917/brands/nav-logos/asc_logo.png)Associatedelectrics](https://www.associatedelectrics.com/)
+[Associatedelectrics](https://www.associatedelectrics.com/)
 
