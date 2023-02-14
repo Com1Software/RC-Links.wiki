@@ -14,6 +14,8 @@
 
 [Teknorc](https://www.teknorc.com/)
 
+[Custom Works RC](https://www.customworksrc.com/)
+
 [CEN Racing](https://www.cenracingusa.com/)
 
 [Reved](https://teamreved.com/en/)
