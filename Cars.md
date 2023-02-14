@@ -50,6 +50,7 @@
 
 [rc4wd](https://store.rc4wd.com/)
 
+[JLB Racing](https://www.jlbracing.cn/)
 
 # Best RC Cars
 
