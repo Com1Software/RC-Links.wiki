@@ -10,5 +10,7 @@
 
 [Arrma](https://www.arrma-rc.com/)
 
+[Deerc.](https://www.deerc.com/)
+
 [Associatedelectrics](https://www.associatedelectrics.com/)
 
