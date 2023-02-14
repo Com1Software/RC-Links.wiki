@@ -10,6 +10,8 @@
 
 [HPI Racing](https://www.hpiracing.com/)
 
+[Xray Racing](https://www.teamxray.com/)
+
 [Teknorc](https://www.teknorc.com/)
 
 [CEN Racing](https://www.cenracingusa.com/)
@@ -43,6 +45,12 @@
 [Associated](https://www.associatedelectrics.com/)
 
 [rc4wd](https://store.rc4wd.com/)
+
+
+# Best RC Cars
+
+[absolutehobbyz.com best brands 2020](https://www.absolutehobbyz.com/best-rc-car-brands-2020.html)
+
 
 
 # WLToys
