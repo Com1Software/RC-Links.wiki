@@ -10,6 +10,8 @@
 
 [Mugen Seiki](https://www.mugenracing.com/)
 
+[Schumacher](https://www.racing-cars.com/)
+
 [Arrma](https://www.arrma-rc.com/)
 
 [Axial](https://www.axialadventure.com/)
